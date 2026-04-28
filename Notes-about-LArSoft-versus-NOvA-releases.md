@@ -22,8 +22,9 @@ Repositories in the distribution bundles:
 - https://github.com/NuSoftHEP/nutools
   - differences due to geant4 differences in nug4
 - ppfx 
-  - testing https://github.com/kordosky/ppfx
-  - using ssh://p-ppfx@cdcvs.fnal.gov/cvs/projects/ppfx (redmine git)
+  - NOvA is using v3 from https://github.com/kordosky/ppfx
+  - LArSoft is using v2 from  https://github.com/NuSoftHEP/ppfxv2
+    - migrated from redmine git ssh://p-ppfx@cdcvs.fnal.gov/cvs/projects/ppfx 
 
 Changes:
 - use nusimdata      v1_29_02
