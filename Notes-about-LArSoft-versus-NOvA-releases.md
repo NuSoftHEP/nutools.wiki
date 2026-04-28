@@ -5,14 +5,25 @@ NOvA uses the nu distribution bundles on SciSoft.  LArSoft uses the nulite distr
 Historically, we have maintained separate branches for NOvA and LArSoft, with either one using the head of develop at times.  We are now merging the two branches as much as possible so that the head of develop can be used for both efforts.  
 
 Repositories in the distribution bundles:
-- https://github.com/NuSoftHEP/nugen
-- https://github.com/NuSoftHEP/nutools
-- https://github.com/NuSoftHEP/nug4
-- https://github.com/NuSoftHEP/nusimdata
-- https://github.com/NuSoftHEP/nuevdb
+- https://github.com/NuSoftHEP/nusimdata 
+  - v1_29_02
 - https://github.com/NuSoftHEP/nufinder
+  - v1_03_00
+- https://github.com/NuSoftHEP/nuevdb 
+  - v1_09_12
 - https://github.com/NuSoftHEP/nurandom
+  - v1_11_05
   - only used by LArSoft
+- https://github.com/NuSoftHEP/nugen
+  - v1_23_03
+- https://github.com/NuSoftHEP/nug4
+  - LArSoft is using geant4 v4_11_2_p02
+  - NOvA is using geant4 v4_11_0_p03e
+- https://github.com/NuSoftHEP/nutools
+  - differences due to geant4 differences in nug4
+- ppfx 
+  - testing https://github.com/kordosky/ppfx
+  - using ssh://p-ppfx@cdcvs.fnal.gov/cvs/projects/ppfx (redmine git)
 
 Changes:
 - use nusimdata      v1_29_02
