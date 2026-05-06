@@ -6,16 +6,16 @@ Historically, we have maintained separate branches for NOvA and LArSoft, with ei
 
 Repositories in the distribution bundles:
 - https://github.com/NuSoftHEP/nusimdata 
-  - v1_29_02
+  - use head of develop
 - https://github.com/NuSoftHEP/nufinder
-  - v1_03_00
+  - use head of develop
 - https://github.com/NuSoftHEP/nuevdb 
-  - v1_09_12
+  - use head of develop
 - https://github.com/NuSoftHEP/nurandom
-  - v1_11_05
+  - use head of develop
   - only used by LArSoft
 - https://github.com/NuSoftHEP/nugen
-  - v1_23_03
+  - LArSoft and NOvA need different branches because genie has an optional build with geant4
 - https://github.com/NuSoftHEP/nug4
   - LArSoft is using geant4 v4_11_2_p02
   - NOvA is using geant4 v4_11_0_p03e
@@ -27,6 +27,9 @@ Repositories in the distribution bundles:
     - migrated from redmine git ssh://p-ppfx@cdcvs.fnal.gov/cvs/projects/ppfx 
 
 Changes:
-- use nusimdata      v1_29_02
+- as of nusimdata      v1_29_02
   - the Modules subdirectory has been removed
   - all Modules are now in nufinder
+- update to cetmodules v3_27_04
+  - in preparation for the eventual migration to spack builds
+- mrb v6_09_12 with support for ppfxv2
