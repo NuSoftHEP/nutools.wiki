@@ -29,7 +29,7 @@ Repositories in the distribution bundles:
 Changes:
 - as of nusimdata      v1_29_02
   - the Modules subdirectory has been removed
-  - all Modules are now in nufinder
+  - all Modules are now in nufinder  v1_03_00 or later
 - update to cetmodules v3_27_04
   - in preparation for the eventual migration to spack builds
 - mrb v6_09_12 with support for ppfxv2
