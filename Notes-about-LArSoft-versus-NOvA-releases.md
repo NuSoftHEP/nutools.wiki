@@ -23,6 +23,7 @@ Repositories in the distribution bundles:
   - differences due to geant4 differences in nug4
 - ppfx 
   - NOvA is using v3 from https://github.com/kordosky/ppfx
+    - some tags may be on the fork https://github.com/kordosky/ppfx
   - LArSoft is using v2 from  https://github.com/NuSoftHEP/ppfxv2
     - migrated from redmine git ssh://p-ppfx@cdcvs.fnal.gov/cvs/projects/ppfx 
 
