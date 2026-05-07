@@ -15,7 +15,7 @@ Repositories in the distribution bundles:
   - use head of develop
   - only used by LArSoft
 - https://github.com/NuSoftHEP/nugen
-  - LArSoft and NOvA need different branches because genie has an optional build with geant4
+  - LArSoft and NOvA are currently using the same release of genie, but require different branches because genie has an optional build with geant4
 - https://github.com/NuSoftHEP/nug4
   - LArSoft is using geant4 v4_11_2_p02
   - NOvA is using geant4 v4_11_0_p03e
