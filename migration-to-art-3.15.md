@@ -35,3 +35,16 @@ In file included from /scratch/garren/nu/v3_24_00/srcs/nugen/nugen/EventGenerato
  
      glob_t g;
 ```
+## generating a dictionary
+
+problem:
+```
+[ 73%] Generating ROOTCint dictionary in nuevdb/EventDisplayBase
+In file included from input_line_9:10:
+In file included from /scratch/garren/nu/v3_24_00/srcs/nuevdb/nuevdb/EventDisplayBase/ServiceTable.h:9:
+In file included from /products/fhiclcpp/v4_19_00/include/fhiclcpp/ParameterSet.h:12:
+/products/fhiclcpp/v4_19_00/include/fhiclcpp/coding.h:202:16: error: out-of-line definition of 'encode' does not match any declaration in namespace 'fhicl::detail'
+fhicl::detail::encode(T const& value)
+               ^~~~~~
+Error: /products/root/v6_30_06/Linux64bit+3.10-2.17-e28-p3915-prof/bin/rootcling: compilation failure (/scratch/garren/nu/v3_24_00/e28p/build_slf7.x86_64/nuevdb/slf7.x86_64.e28.prof/lib/libEventDisplayBase576b2759d4_dictUmbrella.h)
+```
