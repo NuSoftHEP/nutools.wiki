@@ -49,3 +49,5 @@ fhicl::detail::encode(T const& value)
 Error: /products/root/v6_30_06/Linux64bit+3.10-2.17-e28-p3915-prof/bin/rootcling: compilation failure (/scratch/garren/nu/v3_24_00/e28p/build_slf7.x86_64/nuevdb/slf7.x86_64.e28.prof/lib/libEventDisplayBase576b2759d4_dictUmbrella.h)
 ```
 - This problem dates back to https://cdcvs.fnal.gov/redmine/issues/28702, where the event display required dictionaries built with rootcint.
+- problem reported: https://github.com/art-framework-suite/fhicl-cpp/issues/18
+- This problem is fixed in fhiclcpp v4_19_02.  We will need a new critic suite.
