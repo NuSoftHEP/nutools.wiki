@@ -1,8 +1,8 @@
 This page will document changes needed when upgrading from art 3.14 to art 3.15.
 
-## deprecated methods
 
-1. `cet::split_path` is deprecated
+##  `cet::split_path` is deprecated
+
   - problem: 
 ```
 /scratch/garren/nu/v3_24_00/srcs/nugen/nugen/EventGeneratorBase/GENIE/GENIEHelper.cxx: In member function ‘void evgb::GENIEHelper::ExpandFluxFilePatternsDirect()’:
