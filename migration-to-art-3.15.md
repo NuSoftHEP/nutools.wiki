@@ -51,3 +51,12 @@ Error: /products/root/v6_30_06/Linux64bit+3.10-2.17-e28-p3915-prof/bin/rootcling
 - This problem dates back to https://cdcvs.fnal.gov/redmine/issues/28702, where the event display required dictionaries built with rootcint.
 - problem reported: https://github.com/art-framework-suite/fhicl-cpp/issues/18
 - This problem is fixed in fhiclcpp v4_19_02.  We will need a new critic suite.
+
+## build with the critic v2_14_02 suite
+
+- art v3_15_01
+- canvas v3_17_01
+- canvas_root_io v1_14_02
+- gallery v1_23_02
+- clhep v2_4_7_2 
+- [s133](https://cdcvs.fnal.gov/redmine/projects/cet-is-public/wiki/AboutQualifiers#The-s-series)
