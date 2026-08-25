@@ -60,3 +60,7 @@ Error: /products/root/v6_30_06/Linux64bit+3.10-2.17-e28-p3915-prof/bin/rootcling
 - gallery v1_23_02
 - clhep v2_4_7_2 
 - [s133](https://cdcvs.fnal.gov/redmine/projects/cet-is-public/wiki/AboutQualifiers#The-s-series)
+
+## Supported compilers
+
+Because art 3.15 uses c++20 concepts, only e28 (gcc v13_1_0) is supported.  
